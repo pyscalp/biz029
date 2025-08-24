@@ -1,0 +1,6 @@
+<!-- public/images/placeholder-4.svg -->
+<svg width="400" height="300" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="400" height="300" fill="#F7FFF7"/>
+<path d="M200 50 L250 150 L150 150 Z" fill="#FF6B6B"/>
+<path d="M200 250 L250 150 L150 150 Z" fill="#4ECDC4"/>
+</svg>

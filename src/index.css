@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom styles for active NavLink */
+.nav-link-active {
+  @apply text-primary font-semibold border-b-2 border-primary;
+}
+
+/* Base styles for body */
+body {
+  @apply font-sans text-dark bg-light;
+}
+
+/* Scrollbar styling (optional, for aesthetics) */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
